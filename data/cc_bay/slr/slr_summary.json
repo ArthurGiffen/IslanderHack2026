@@ -1,0 +1,247 @@
+{
+  "climate_years": 5,
+  "permanent_threshold": 0.05,
+  "exposed_today_km2": 20.47,
+  "scenarios": [
+    {
+      "rise_cm": 0,
+      "permanently_flooded_km2": 0.0,
+      "share_of_today_lost": 0.0,
+      "png": "slr_0cm.png",
+      "flats": [
+        {
+          "name": "Flat A",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat B",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat C",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat D",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat E",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat F",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat G",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat H",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat I",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat J",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat K",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat L",
+          "share_lost": 0.0
+        },
+        {
+          "name": "Flat M",
+          "share_lost": 0.0
+        }
+      ]
+    },
+    {
+      "rise_cm": 10,
+      "permanently_flooded_km2": 1.2,
+      "share_of_today_lost": 0.059,
+      "png": "slr_10cm.png",
+      "flats": [
+        {
+          "name": "Flat A",
+          "share_lost": 0.014
+        },
+        {
+          "name": "Flat B",
+          "share_lost": 0.003
+        },
+        {
+          "name": "Flat C",
+          "share_lost": 0.045
+        },
+        {
+          "name": "Flat D",
+          "share_lost": 0.021
+        },
+        {
+          "name": "Flat E",
+          "share_lost": 0.013
+        },
+        {
+          "name": "Flat F",
+          "share_lost": 0.091
+        },
+        {
+          "name": "Flat G",
+          "share_lost": 0.004
+        },
+        {
+          "name": "Flat H",
+          "share_lost": 0.083
+        },
+        {
+          "name": "Flat I",
+          "share_lost": 0.04
+        },
+        {
+          "name": "Flat J",
+          "share_lost": 0.06
+        },
+        {
+          "name": "Flat K",
+          "share_lost": 0.051
+        },
+        {
+          "name": "Flat L",
+          "share_lost": 0.024
+        },
+        {
+          "name": "Flat M",
+          "share_lost": 0.082
+        }
+      ]
+    },
+    {
+      "rise_cm": 25,
+      "permanently_flooded_km2": 2.98,
+      "share_of_today_lost": 0.145,
+      "png": "slr_25cm.png",
+      "flats": [
+        {
+          "name": "Flat A",
+          "share_lost": 0.06
+        },
+        {
+          "name": "Flat B",
+          "share_lost": 0.02
+        },
+        {
+          "name": "Flat C",
+          "share_lost": 0.147
+        },
+        {
+          "name": "Flat D",
+          "share_lost": 0.062
+        },
+        {
+          "name": "Flat E",
+          "share_lost": 0.039
+        },
+        {
+          "name": "Flat F",
+          "share_lost": 0.196
+        },
+        {
+          "name": "Flat G",
+          "share_lost": 0.006
+        },
+        {
+          "name": "Flat H",
+          "share_lost": 0.202
+        },
+        {
+          "name": "Flat I",
+          "share_lost": 0.132
+        },
+        {
+          "name": "Flat J",
+          "share_lost": 0.184
+        },
+        {
+          "name": "Flat K",
+          "share_lost": 0.16
+        },
+        {
+          "name": "Flat L",
+          "share_lost": 0.108
+        },
+        {
+          "name": "Flat M",
+          "share_lost": 0.203
+        }
+      ]
+    },
+    {
+      "rise_cm": 50,
+      "permanently_flooded_km2": 9.45,
+      "share_of_today_lost": 0.462,
+      "png": "slr_50cm.png",
+      "flats": [
+        {
+          "name": "Flat A",
+          "share_lost": 0.473
+        },
+        {
+          "name": "Flat B",
+          "share_lost": 0.163
+        },
+        {
+          "name": "Flat C",
+          "share_lost": 0.611
+        },
+        {
+          "name": "Flat D",
+          "share_lost": 0.148
+        },
+        {
+          "name": "Flat E",
+          "share_lost": 0.153
+        },
+        {
+          "name": "Flat F",
+          "share_lost": 0.449
+        },
+        {
+          "name": "Flat G",
+          "share_lost": 0.02
+        },
+        {
+          "name": "Flat H",
+          "share_lost": 0.554
+        },
+        {
+          "name": "Flat I",
+          "share_lost": 0.546
+        },
+        {
+          "name": "Flat J",
+          "share_lost": 0.375
+        },
+        {
+          "name": "Flat K",
+          "share_lost": 0.625
+        },
+        {
+          "name": "Flat L",
+          "share_lost": 0.615
+        },
+        {
+          "name": "Flat M",
+          "share_lost": 0.584
+        }
+      ]
+    }
+  ]
+}
